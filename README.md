@@ -17,7 +17,9 @@
 	2. Test by uploading image file having no spaces in the name in project01-rawdata bucket
 	3. It should create compressed image and store in project01-processeddata bucket
 
+
 # CloudFormation Template
+```yaml
 AWSTemplateFormatVersion: '2010-09-09'
 
 Description: Image Processing Lambda Application
