@@ -1,10 +1,10 @@
 # lambda-functions
-Automated Infra deployment:
+### Automated Infra deployment:
 	1. Use Cloudformation template given below and deploy it
 	2. Lambda function-->Configuration (Add trigger to S3:project01-rawdata)
 	3. Zip the entire code base of this library & Use deploy zip option on AWS lambda and browse this zip file
 
-Manual Infra deployment:
+### Manual Infra deployment:
 	1. Create 2 storage accounts (project01-rawdata & project01-processeddata)
 	2. Create role LambdaImageProcessorRole & assign permission policy as AWSLambdaBasicExecutionRole & AmazonS3FullAccess
 	3. Create Lambda function ImageProcessor
@@ -12,7 +12,7 @@ Manual Infra deployment:
 	5. Lambda function-->Configuration (Increase timeout to 1 min)
     6. Lambda function-->Configuration (Add trigger to S3:project01-rawdata)
 
-Deploy function & Testing
+### Deploy function & Testing
     1. Click on Deploy function to update the changes.
 	2. Test by uploading image file having no spaces in the name in project01-rawdata bucket
 	3. It should create compressed image and store in project01-processeddata bucket
